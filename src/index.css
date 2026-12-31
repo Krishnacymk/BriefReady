@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #09090b;
+    font-family: "Radio Canada Big", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  html.dark body {
+    background-color: #111113;
+    color: #f4f4f5;
+  }
+}
+
+.hero-atmosphere {
+  background: linear-gradient(
+    180deg,
+    #a8d3ff 0%,
+    #d3e3ef 46%,
+    #fff4df 82%,
+    #ffffff 100%
+  );
+}
+
+html.dark .hero-atmosphere {
+  background: linear-gradient(
+    180deg,
+    #182230 0%,
+    #171a21 48%,
+    #1a1916 84%,
+    #111113 100%
+  );
+}
+
+.values-halftone {
+  background-color: #f4ece0;
+  background-image: radial-gradient(rgba(102, 100, 15, 0.14) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+html.dark .values-halftone {
+  background-color: #161618;
+  background-image: radial-gradient(rgba(255, 245, 70, 0.08) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.footer-halftone {
+  background-color: #fff546;
+  background-image: radial-gradient(rgba(102, 100, 15, 0.25) 1.2px, transparent 1.2px);
+  background-size: 8px 8px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.5);
+}
